@@ -1,4 +1,4 @@
-![Alt text](https://g.gravizo.com/source/custom_mark12?https%3A%2F%2Fgithub.com%2Fcvut-czm%2Fpersonal_sandbox%2Fwiki%2FTechnicalDocumentation
+![Alt text](https://g.gravizo.com/source/svg/custom_mark12?https%3A%2F%2Fgithub.com%2Fcvut-czm%2Fpersonal_sandbox%2Fwiki%2FTechnicalDocumentation)
 <details> 
 <summary></summary>
 custom_mark12
