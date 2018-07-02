@@ -1,15 +1,19 @@
-![Alt text](https://g.gravizo.com/source/svg/custom_mark12?https://raw.githubusercontent.com/wiki/cvut-czm/personal_sandbox/TechnicalDocumentation.md)
+![Alt text](https://g.gravizo.com/source/svg/custom_mark98?https://raw.githubusercontent.com/wiki/cvut-czm/personal_sandbox/TechnicalDocumentation.md)
 <details> 
 <summary></summary>
-custom_mark12
-/**
-*Personal Sandbox
-*@opt commentname
-*@note Notes can
-*be extended to
-*span multiple lines
-*/
-class PersonalSandbox{}
-
-custom_mark12
+custom_mark98
+ graph G {
+EventHandlers[shape=box];
+Tasks[shape=box];
+ PersonalSandbox[shape=box];
+DatabaseEntities[shape=box];
+Lib[shape=box];
+PrivacyProvider[shape=box];
+  PersonalSandbox -- EventHandlers;
+  PersonalSandbox -- Tasks;
+ PersonalSandbox -- DatabaseEntities;
+ PersonalSandbox -- Lib;
+ PersonalSandbox -- PrivacyProvider;
+  }
+custom_mark98
 </details>
