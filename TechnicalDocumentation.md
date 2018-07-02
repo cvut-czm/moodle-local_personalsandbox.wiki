@@ -1,21 +1,15 @@
-![Alt text](https://g.gravizo.com/source/svg/custom_mark09?https://raw.githubusercontent.com/wiki/cvut-czm/personal_sandbox/TechnicalDocumentation.md)
+![Alt text](https://g.gravizo.com/source/svg/custom_mark12?https://raw.githubusercontent.com/wiki/cvut-czm/personal_sandbox/TechnicalDocumentation.md)
 <details> 
 <summary></summary>
-custom_mark09
-  digraph G {
-    size ="4,4";
-    main [shape=box];
-    main -> parse [weight=8];
-    parse -> execute;
-    main -> init [style=dotted];
-    main -> cleanup;
-    execute -> { make_string; printf};
-    init -> make_string;
-    edge [color=red];
-    main -> printf [style=bold,label="100 times"];
-    make_string [label="make a string"];
-    node [shape=box,style=filled,color=".7 .3 1.0"];
-    execute -> compare;
-  }
-custom_mark09
+custom_mark12
+/**
+*Personal Sandbox
+*@opt commentname
+*@note Notes can
+*be extended to
+*span multiple lines
+*/
+class PersonalSandbox{}
+
+custom_mark12
 </details>
