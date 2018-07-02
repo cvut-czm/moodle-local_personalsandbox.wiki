@@ -55,4 +55,6 @@ This plugin contains a single database table (course_personal_sandbox) that repr
 | local/personal_sandbox:update | *Currently not used.* |
 
 ## Privacy Provider
-We are fully GDPR compliant and our provider specifies how and why we need a user identification. So we can map it to his sandbox.
+We are fully GDPR compliant and our provider specifies how and why we need a user identification. 
+
+TL;DR; So we can map him to his sandbox.
