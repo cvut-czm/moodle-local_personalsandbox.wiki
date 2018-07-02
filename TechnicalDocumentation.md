@@ -1,7 +1,7 @@
-![Alt text](https://g.gravizo.com/source/svg/custom_mark17?https://raw.githubusercontent.com/wiki/cvut-czm/personal_sandbox/TechnicalDocumentation.md)
+![Alt text](https://g.gravizo.com/source/svg/custom_mark10?https://raw.githubusercontent.com/wiki/cvut-czm/personal_sandbox/TechnicalDocumentation.md)
 <details> 
 <summary></summary>
-custom_mark17
+custom_mark10
   digraph G {
     size ="4,4";
     main [shape=box];
@@ -17,5 +17,5 @@ custom_mark17
     node [shape=box,style=filled,color=".7 .3 1.0"];
     execute -> compare;
   }
-custom_mark17
+custom_mark10
 </details>
