@@ -1,4 +1,4 @@
-![Alt text](https://g.gravizo.com/source/svg/custom_mark98?https://raw.githubusercontent.com/wiki/cvut-czm/personal_sandbox/TechnicalDocumentation.md)
+![Alt text](https://g.gravizo.com/source/svg/custom_mark98?https://raw.githubusercontent.com/wiki/cvut-czm/moodle-local_personalsandbox/TechnicalDocumentation.md)
 <details> 
 <summary></summary>
 custom_mark98
